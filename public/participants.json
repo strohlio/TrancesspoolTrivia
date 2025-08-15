@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dan",
+    "displayName": "Dan"
+  },
+  {
+    "id": "adam",
+    "displayName": "Adam Mandelbaum"
+  },
+  {
+    "id": "ariel",
+    "displayName": "Ariel Shaffir (Chels)"
+  },
+  {
+    "id": "ricci",
+    "displayName": "Ricci Plotkin"
+  },
+  {
+    "id": "shaun",
+    "displayName": "Shaun Plotkin"
+  },
+  {
+    "id": "brad",
+    "displayName": "Brad Silberg (Bird)"
+  },
+  {
+    "id": "matty",
+    "displayName": "Matthew Jones (Matty)"
+  }
+]
